@@ -4,6 +4,11 @@ export default defineConfig({
   base: "./",
   build: {
     target: "es2023",
-    rollupOptions: { input: { app: "index.html" } },
+    rollupOptions: {
+      input: {
+        app: "index.html",
+        akari: "akari.html",
+      },
+    },
   },
 });
